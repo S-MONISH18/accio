@@ -47,4 +47,4 @@ databases:
   - name: tomato-live-db
     plan: free
     databaseName: tomato_live
-    user: postgres
+    user: tomato_live_user
