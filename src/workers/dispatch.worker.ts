@@ -39,6 +39,7 @@ export class DispatchWorker implements OnModuleInit, OnModuleDestroy {
             parsed.pathname && parsed.pathname.length > 1
               ? parseInt(parsed.pathname.slice(1), 10)
               : 0,
+          ...(parsed.protocol === 'rediss:' ? { tls: {} } : {}),
           maxRetriesPerRequest: null,
         },
         concurrency: 10,

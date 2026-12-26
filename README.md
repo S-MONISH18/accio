@@ -6,6 +6,18 @@ It automatically dispatches the nearest eligible rider asynchronously when an or
 
 ---
 
+## Live Deployment
+
+- **Base URL**: https://tomato-live-api-5g5c.onrender.com
+- **Swagger / OpenAPI Docs**: https://tomato-live-api-5g5c.onrender.com/docs
+- **OpenAPI JSON Spec**: https://tomato-live-api-5g5c.onrender.com/docs-json
+- **Health Check**: https://tomato-live-api-5g5c.onrender.com/api/health
+- **Restaurants**: https://tomato-live-api-5g5c.onrender.com/api/restaurants
+
+> **Note:** Hosted on Render's free tier. If the service has been idle, the first request may take ~30–60 seconds to wake up (cold start); subsequent requests respond in under 1 second.
+
+---
+
 ## Architecture Overview
 
 ```
@@ -97,6 +109,7 @@ npm run start:worker:dev
 | `GPS_SMOOTHING_ALPHA` | `0.7` | EMA smoothing factor for noisy GPS readings |
 | `ENABLE_IN_PROCESS_WORKER` | `false` | Optional single-process worker mode |
 | `ENABLE_EVAL_ENDPOINTS` | `true` | Enables `POST /api/eval/actors` |
+| `AUTO_SEED` | `false` (`true` in `render.yaml`) | Runs idempotent seed automatically on container boot |
 | `THROTTLE_TTL_SECONDS` | `60` | Global rate-limit window (auth endpoints keep stricter limits) |
 | `THROTTLE_LIMIT` | `2000` | Global rate-limit max requests per window |
 | `OPENAI_API_KEY` | *(empty)* | Optional LLM key for AI support synthesis |

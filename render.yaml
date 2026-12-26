@@ -27,6 +27,8 @@ services:
         value: "true"
       - key: ENABLE_IN_PROCESS_WORKER
         value: "true"
+      - key: AUTO_SEED
+        value: "true"
       - key: DISPATCH_RADIUS_KM
         value: 5
       - key: DISPATCH_OFFER_TIMEOUT_SECONDS
